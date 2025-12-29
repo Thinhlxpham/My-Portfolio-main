@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thinh Pham</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js"></script>
+  <script src="https://kit.fontawesome.com/478bd2c4ff.js" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+  </script>
+  <script type="text/javascript">
+    (function () {
+      emailjs.init({
+        publicKey: "OJxPPthQIl_lY8FZu",
+      });
+    })();
+  </script>
+</head>
+
+<body>
+
+  <div class="success">
+    <i class="fa-regular fa-circle-check success_icon"></i>
+    <div class="success_text">
+      <span class="success_text_title">Message Sent!</span>
+      <p class="success_text_para">Your message has been receive. I'll get back to you soon!</p>
+    </div>
+  </div>
+  <!-- Nav Bar -->
+  <nav class="nav">
+    <div class="nav_container">
+      <span class="nav_logo">Thinh Pham</span>
+      <div class="nav_links">
+        <a href="#home" class="nav_link">Home</a>
+        <a href="#about" class="nav_link">About</a>
+        <a href="#projects" class="nav_link">Projects</a>
+        <a href="#contact" class="nav_link">
+          <button class="nav_link_button">Contact</button>
+        </a>
+      </div>
+      <button class="nav_menu" onclick="openMenu()">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+  </nav>
+
+  <div class="menu_wrapper">
+    <nav class="menu">
+      <button class="menu_close" onclick="closeMenu()">
+        <i class="fa-solid fa-x"></i>
+      </button>
+      <div class="menu_links">
+        <a href="#home" class="menu_link" onclick="closeMenu()">Home</a>
+        <a href="#about" class="menu_link" onclick="closeMenu()">About Me</a>
+        <a href="#projects" class="menu_link" onclick="closeMenu()">Projects</a>
+        <a href="contact" class="menu_link" onclick="closeMenu()">
+          <button class="menu_link_button">Contact</button>
+        </a>
+      </div>
+    </nav>
+  </div>
+  <!-- Header -->
+  <header id="home">
+    <svg id="visual" viewBox="0 0 1200 1300" width="880" height="1200" xmlns="http://www.w3.org/2000/svg" version="1.1"
+      class="blob blob-header">
+      <g transform="translate(927.4519875387796 -111.9512848530959)">
+        <path
+          d="M648.8 -752.4C919.6 -545.9 1272.3 -416.2 1356.5 -200.5C1440.7 15.3 1256.4 317.2 1074.3 608.8C892.3 900.4 712.4 1181.7 443.3 1327C174.2 1472.2 -184.1 1481.3 -364.5 1290.3C-544.9 1099.4 -547.4 708.5 -624.9 430.5C-702.4 152.5 -854.9 -12.6 -829.6 -144.5C-804.2 -276.4 -601 -375.2 -433.1 -599.8C-265.2 -824.3 -132.6 -1174.7 28.2 -1208.3C189 -1241.9 378 -958.8 648.8 -752.4"
+          fill="#000000"></path>
+      </g>
+    </svg>
+    <div class="container">
+      <div class="row header_row">
+        <div class="header_span">Hey, I'm</div>
+        <h1 class="header_title">Thinh Pham</h1>
+        <h2 class="header_subtitle">Web Developer</h2>
+        <span class="header_about">Find out more <a href="#home" class="bold">about me.</a></span>
+        <div class="header_links">
+          <a href="https://www.linkedin.com/in/thinh-pham-92bb58277/" class="header_link" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/Thinhlxpham" class="header_link" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+        <a class="header_scroll" href="#about">
+          <i class="fa-solid fa-angle-down"></i>
+          <i class="fa-solid fa-angle-down"></i>
+          <i class="fa-solid fa-angle-down"></i>
+        </a>
+      </div>
+    </div>
+
+  </header>
+
+  <main>
+    <section id="about">
+      <div class="container">
+        <div class="row about_row">
+          <div class="about_content">
+            <div class="about_text">
+              <h3 class="about_title">About me</h3>
+              <h4 class="about_text_subtitle">Thinh Pham</h4>
+              <p class="about_text_para">
+                I'm a <span class="bold"> web developer</span> with <span class="bold">Associate Degree</span> who
+                eligible to work United State developing <span class="bold">high quality real world</span> and sovling
+                difficult web application problem with use of HTML5, CSS, JavaScript, React, and NodeJS.
+              </p>
+            </div>
+            <div class="about_skills">
+              <h3 class="about_title">My Skill</h3>
+              <div class="about_skill_wrapper">
+                <figure class="about_skill">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTML5_Badge.svg/240px-HTML5_Badge.svg.png"
+                    alt="" class="about_skill_image">
+                  <span class="about_skill_name">HTML</span>
+                </figure>
+                <figure class="about_skill">
+                  <img src="https://cdn.iconscout.com/icon/free/png-256/css-131-722685.png" alt=""
+                    class="about_skill_image">
+                  <span class="about_skill_name">CSS</span>
+                </figure>
+                <figure class="about_skill">
+                  <img src="https://cdn.iconscout.com/icon/free/png-256/javascript-1-225993.png" alt=""
+                    class="about_skill_image">
+                  <span class="about_skill_name">JavaScript</span>
+                </figure>
+                <figure class="about_skill">
+                  <img src="https://cdn.iconscout.com/icon/free/png-256/react-3-1175109.png" alt=""
+                    class="about_skill_image">
+                  <span class="about_skill_name">React</span>
+                </figure>
+                <figure class="about_skill">
+                  <img src="./assets/nodejs.png" alt="" class="about_skill_image">
+                  <span class="about_skill_name">NodeJS</span>
+                </figure>
+              </div>
+            </div>
+          </div>
+          <figure class="about_image_wrapper">
+            <img src="assets/about_me.JPG" alt="" class="about_image">
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <svg id="visual" viewBox="0 0 1200 1300" width="880" height="1200" xmlns="http://www.w3.org/2000/svg"
+        version="1.1" class="blob blob-projects">
+        <g transform="translate(927.4519875387796 -111.9512848530959)">
+          <path
+            d="M648.8 -752.4C919.6 -545.9 1272.3 -416.2 1356.5 -200.5C1440.7 15.3 1256.4 317.2 1074.3 608.8C892.3 900.4 712.4 1181.7 443.3 1327C174.2 1472.2 -184.1 1481.3 -364.5 1290.3C-544.9 1099.4 -547.4 708.5 -624.9 430.5C-702.4 152.5 -854.9 -12.6 -829.6 -144.5C-804.2 -276.4 -601 -375.2 -433.1 -599.8C-265.2 -824.3 -132.6 -1174.7 28.2 -1208.3C189 -1241.9 378 -958.8 648.8 -752.4"
+            fill="#000000"></path>
+        </g>
+      </svg>
+      <svg id="visual" viewBox="0 0 1200 1300" width="880" height="1200" xmlns="http://www.w3.org/2000/svg"
+        version="1.1" class="blob blob-projects2">
+        <g transform="translate(927.4519875387796 -111.9512848530959)">
+          <path
+            d="M648.8 -752.4C919.6 -545.9 1272.3 -416.2 1356.5 -200.5C1440.7 15.3 1256.4 317.2 1074.3 608.8C892.3 900.4 712.4 1181.7 443.3 1327C174.2 1472.2 -184.1 1481.3 -364.5 1290.3C-544.9 1099.4 -547.4 708.5 -624.9 430.5C-702.4 152.5 -854.9 -12.6 -829.6 -144.5C-804.2 -276.4 -601 -375.2 -433.1 -599.8C-265.2 -824.3 -132.6 -1174.7 28.2 -1208.3C189 -1241.9 378 -958.8 648.8 -752.4"
+            fill="#000000"></path>
+        </g>
+      </svg>
+      <div class="row project_row">
+        <h2 class="projects_title">Projects</h2>
+        <div class="project">
+          <figure class="project_image_wrapper">
+            <img src="./assets/NFT-Blockchain.png" alt="" class="project_image">
+            <div class="project_image_links">
+              <a class="project_image_link" target="_blank"
+                href="https://thinh-internship-git-main-thinhs-projects-065264d2.vercel.app/">
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </a>
+              <a class="project_image_link" target="_blank" href="https://github.com/Thinhlxpham/Thinh-internship">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </figure>
+          <div class="project_description">
+            <h3 class="project_title">
+              NFT Investment Portfolio
+            </h3>
+            <div class="project_skills">
+              <div class="project_skill">HTML</div>
+              <div class="project_skill">CSS</div>
+              <div class="project_skill">JavaScript</div>
+              <div class="project_skill">React</div>
+              <div class="project_skill">API Integration</div>
+            </div>
+            <p class="project_para">
+              An online platform that allows users to rent product for personal or business use. It provides an
+              easy-to-use
+              interface for searching, comparing, and reserving product from a selection of different type product
+              fetched from
+              an API
+            </p>
+            <div class="project_links">
+              <a href="https://thinh-internship-git-main-thinhs-projects-065264d2.vercel.app/" target="_blank"
+                class="project_link">
+                <span>Live Link</span>
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </a>
+              <a href="https://github.com/Thinhlxpham/Thinh-internship" target="_blank" class="project_link">
+                <span>Git Hub</span>
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project">
+          <figure class="project_image_wrapper">
+            <img src="./assets/eccomerce.PNG" alt="" class="project_image">
+            <div class="project_image_links">
+              <a class="project_image_link" target="_blank" href="https://ecommerce-app-sigma-one.vercel.app/">
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </a>
+              <a class="project_image_link" target="_blank" href="https://github.com/Thinhlxpham/ecommerce-app">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </figure>
+          <div class="project_description">
+            <h3 class="project_title">
+              Ecommerce Store
+            </h3>
+            <div class="project_skills">
+              <div class="project_skill">HTML</div>
+              <div class="project_skill">CSS</div>
+              <div class="project_skill">JavaScript</div>
+              <div class="project_skill">React</div>
+            </div>
+            <p class="project_para">
+              Experience our React-based ecommerce site, boasting a wide selection of products from top suppliers.
+              Effortlessly navigate, compare, and purchase items for personal or business use. Enjoy seamless
+              transactions and advanced functionality for a superior shopping experience.
+            </p>
+            <div class="project_links">
+              <a href="https://ecommerce-app-sigma-one.vercel.app/" target="_blank" class="project_link">
+                <span>Live Link</span>
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </a>
+              <a href="https://github.com/Thinhlxpham/ecommerce-app" target="_blank" class="project_link">
+                <span>Git Hub</span>
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project">
+          <figure class="project_image_wrapper">
+            <img src="assets/movie.PNG" alt="" class="project_image">
+            <div class="project_image_links">
+              <a class="project_image_link" target="_blank" href="https://movie-app-project-omega.vercel.app/">
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </a>
+              <a class="project_image_link" target="_blank" href="https://github.com/Thinhlxpham/Movie-app-project">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </figure>
+          <div class="project_description">
+            <h3 class="project_title">
+              Movie Website
+            </h3>
+            <div class="project_skills">
+              <div class="project_skill">HTML</div>
+              <div class="project_skill">CSS</div>
+              <div class="project_skill">JavaScript</div>
+              <div class="project_skill">React</div>
+            </div>
+            <p class="project_para">
+              This movies site displays movies dynamically from an API.
+              Users can search for movies, view movie details, and add movies to their watchlist.
+              The site is built using React and styled with CSS.
+            </p>
+            <div class="project_links">
+              <a href="https://movie-app-project-omega.vercel.app/" target="_blank" class="project_link">
+                <span>Live Link</span>
+                <i class="fa-solid fa-up-right-from-square"></i>
+              </a>
+              <a href="https://github.com/Thinhlxpham/Movie-app-project" target="_blank" class="project_link">
+                <span>Git Hub</span>
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <section id="contact">
+      <div class="container">
+        <div class="row contact_row">
+          <div class="contact_description">
+            <h2 class="contact_title">Contact</h2>
+            <h3 class="contact_subtitle">Ready to build something great?</h3>
+            <p class="contact_para">
+              If you have opportunity, ideal or questions you
+              want to throw my way, don't hesitate to message me!
+            </p>
+            <a href="mailto:thinhpham1842005@gmail.com" class="contact_link">
+              <i class="fa-solid fa-envelope"></i>
+              <span>thinhpham1842005@gmail.com</span>
+            </a>
+          </div>
+          <form class="contact_form" onsubmit="sendEmail(event)">
+            <div class="form_item">
+              <label class="form_item_label">Name</label>
+              <input type="text" required name="name" class="form_item_input">
+            </div>
+            <div class="form_item">
+              <label class="form_item_label">Email</label>
+              <input type="email" required name="email" class="form_item_input">
+            </div>
+            <div class="form_item">
+              <label class="form_item_label">Message</label>
+              <textarea required name="message" class="form_item_textarea"></textarea>
+            </div>
+            <button class="contact_form_submit">
+              Send
+              <div class="contact_form_loading hidden">
+                <i class="fa-solid fa-spinner contact_form_loading_icon"></i>
+              </div>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer>
+    <div class="row footer_row">
+      <span class="footer_copyright">Copyright @Thinh Pham. All right reserved</span>
+      <div class="footer_links">
+        <a href="https://www.linkedin.com/in/thinh-lx-pham-92bb58277/" target="_blank" class="footer_link">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a href="https://github.com/Thinhlxpham" target="_blank" class="footer_link">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
